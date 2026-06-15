@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+markdownify
+sentence-transformers
+rank_bm25
+gigachat
+numpy
+streamlit
+fastapi
+uvicorn[standard]

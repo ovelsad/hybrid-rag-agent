@@ -1,0 +1,15 @@
+.git
+.gitignore
+.idea
+.vscode
+__pycache__
+*.pyc
+*.pyo
+.ipynb_checkpoints
+*.ipynb
+README.md
+streamlit_app.py
+screenshot_*.png
+articles/
+.env
+.env.local
