@@ -13,6 +13,9 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
+# Собранный индекс (пересобирается командой python pipeline.py build)
+index/
+
 # IDE / editor
 .idea/
 .vscode/

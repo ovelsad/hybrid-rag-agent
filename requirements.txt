@@ -1,10 +1,30 @@
-requests
-beautifulsoup4
-markdownify
-sentence-transformers
-rank_bm25
-gigachat
-numpy
-streamlit
-fastapi
-uvicorn[standard]
+# Версии зафиксированы: без этого установка через полгода поставит другие
+# мажорные версии, и окружение перестанет быть воспроизводимым.
+#
+# torch тянется как зависимость sentence-transformers. По умолчанию ставится
+# сборка с поддержкой CUDA примерно на 2 ГБ. Если GPU нет, CPU-версия ставится
+# отдельной командой ДО этого файла:
+#   pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+
+# Парсер
+requests==2.32.3
+beautifulsoup4==4.14.3
+markdownify==1.2.2
+markdown-it-py==4.0.0
+
+# Ретривер
+numpy==1.26.4
+rank_bm25==0.2.2
+snowballstemmer==3.0.1
+torch==2.2.2
+transformers==4.40.2
+sentence-transformers==3.0.1
+
+# Агент
+gigachat==0.2.1
+python-dotenv==1.2.1
+
+# Сервис и демо
+fastapi==0.115.14
+uvicorn[standard]==0.35.0
+streamlit==1.57.0
